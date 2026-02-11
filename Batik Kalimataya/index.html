@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Batik Kalimata | Fashion Batik Nusantara</title>
+  <meta name="description" content="Batik Kalimata adalah brand fashion batik bernuansa etnik modern. Menyediakan koleksi batik berkualitas untuk pria dan wanita." />
+  <meta name="keywords" content="batik, batik modern, batik etnik, batik kalimata, fashion batik" />
+  <style>
+    :root {
+      --brown-dark: #4e342e;
+      --brown-main: #6d4c41;
+      --brown-light: #d7ccc8;
+      --cream: #f5f1ee;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: var(--cream);
+      color: #2b2b2b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--brown-dark);
+      color: #fff;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    header img {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 1.5rem;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      color: var(--brown-main);
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+    }
+
+    /* Preview Scroll */
+    .preview-scroll {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+    }
+
+    .preview-scroll img {
+      width: 260px;
+      height: 360px;
+      object-fit: cover;
+      border-radius: 8px;
+      scroll-snap-align: start;
+      flex-shrink: 0;
+    }
+
+    /* Katalog */
+    .catalog {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .catalog img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    /* Testimoni */
+    .testimonial {
+      position: relative;
+      overflow: hidden;
+      background: var(--brown-light);
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+
+    .testimonial-track {
+      display: flex;
+      animation: slide 18s infinite;
+    }
+
+    .testimonial-item {
+      min-width: 100%;
+      padding: 1rem;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      33% { transform: translateX(-100%); }
+      66% { transform: translateX(-200%); }
+      100% { transform: translateX(0); }
+    }
+
+    footer {
+      background: var(--brown-dark);
+      color: #fff;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    footer a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.7rem 1.2rem;
+      background: var(--brown-main);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    footer a:hover {
+      background: #5d4037;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://link-logo-anda.png" alt="Logo Batik Kalimata" />
+  <h1>Batik Kalimata</h1>
+</header>
+
+<main>
+  <section aria-label="Preview Produk">
+    <h2>Preview Produk Unggulan</h2>
+    <div class="preview-scroll">
+      <img src="https://link-gambar-1.jpg" alt="Batik Kalimata motif klasik" />
+      <img src="https://link-gambar-2.jpg" alt="Batik Kalimata motif modern" />
+      <img src="https://link-gambar-3.jpg" alt="Batik Kalimata motif etnik" />
+    </div>
+  </section>
+
+  <section aria-label="Tentang Kami">
+    <h2>Tentang Batik Kalimata</h2>
+    <p>Batik Kalimata menghadirkan busana batik bernuansa etnik modern. Kami fokus pada kualitas kain, detail motif, dan kenyamanan pemakaian.</p>
+  </section>
+
+  <section aria-label="Katalog Produk">
+    <h2>Katalog Batik</h2>
+    <div class="catalog">
+      <img src="https://link-katalog-1.jpg" alt="Kemeja batik pria" />
+      <img src="https://link-katalog-2.jpg" alt="Dress batik wanita" />
+      <img src="https://link-katalog-3.jpg" alt="Outer batik modern" />
+      <img src="https://link-katalog-4.jpg" alt="Batik casual" />
+    </div>
+  </section>
+
+  <section aria-label="Testimoni Pelanggan">
+    <h2>Testimoni Pelanggan</h2>
+    <div class="testimonial">
+      <div class="testimonial-track">
+        <div class="testimonial-item">
+          <p>"Batiknya nyaman dan desainnya elegan. Sangat cocok untuk acara formal."</p>
+          <strong>- Rina, Solo</strong>
+        </div>
+        <div class="testimonial-item">
+          <p>"Kualitas kain premium. Pengiriman cepat."</p>
+          <strong>- Ahmad, Yogyakarta</strong>
+        </div>
+        <div class="testimonial-item">
+          <p>"Motif batiknya unik dan beda dari yang lain."</p>
+          <strong>- Sari, Semarang</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Beli Produk Resmi Batik Kalimata</p>
+  <a href="https://shopee.co.id/toko-anda" target="_blank" rel="noopener">Shopee</a>
+  <a href="https://wa.me/628xxxxxxxxxx" target="_blank" rel="noopener">WhatsApp</a>
+  <p>&copy; 2026 Batik Kalimata</p>
+</footer>
+
+</body>
+</html>
